@@ -1,0 +1,6 @@
+{
+  "name": "CoopServe",
+  "description": "Cooperative household and community services in Bhopal, India. Book local plumbers, cleaners, electricians, carpenters, painters, and gardeners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
